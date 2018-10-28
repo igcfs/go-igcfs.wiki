@@ -5,7 +5,7 @@ To be written...
 
 # IGCFS: Technical specification
 
-   * [Introduction](igcfs-introduction)
+   * [[Introduction]]
    * Background
       * Distributed Hash Tables (Kademlia)
          * [libp2p dht node](https://github.com/ipfs/dht-node)
