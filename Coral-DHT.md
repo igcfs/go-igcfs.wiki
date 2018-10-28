@@ -12,6 +12,8 @@ The Coral DHT extends Kademlia in three particularly important ways:
 
 3. Coral organizes a hierarchy of separate DHTs called clusters depending on region and size. This enables nodes to query peers in their region first, finding nearby data without querying distant nodes and greatly reducing the latency of lookups.
 
-References
+
+### References
+
 * [Democratizing content publication with Coral by Michael J. Freedman, Eric Freudenthal, David Mazieres](https://pdfs.semanticscholar.org/4143/006482848287f667067654d0a2f4a87a8bfb.pdf)
 
